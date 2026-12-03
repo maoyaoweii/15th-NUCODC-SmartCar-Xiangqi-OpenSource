@@ -413,7 +413,7 @@ def draw_visualization(img: np.ndarray, res: dict, score_only: bool = False) -> 
             draw.rectangle([tb[0] - 2, tb[1] - 1, tb[2] + 2, tb[3] + 1], fill=bg)
             draw.text((x1, max(0, y1 - f_sz - 4)), txt, fill=(255, 255, 255), font=font)
 
-        banner = f"V5.2 ONNX | 车:{len(res['cars'])} 棋:{len(res['pieces'])} 拒:{len(res['filtered_out'])} | 红{res['red_score']}分 白{res['black_score']}分"
+        banner = f"V5.3 ONNX | 车:{len(res['cars'])} 棋:{len(res['pieces'])} 拒:{len(res['filtered_out'])} | 红{res['red_score']}分 白{res['black_score']}分"
         draw.rectangle([0, 0, pil.width, f_sz + 18], fill=(15, 23, 42))
         draw.text((10, 6), banner, fill=(255, 255, 255), font=bfont)
         return cv2.cvtColor(np.array(pil), cv2.COLOR_RGB2BGR)
